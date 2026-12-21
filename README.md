@@ -157,7 +157,7 @@ theme:
 6. `bun run tts` でナレーション音声を生成
 7. `bun run video` で最終動画を合成
 
-詳しい作成手順は `CLAUDE.md`、デザイン基準は `docs/design-principles.md` を参照。
+詳しい作成手順は `AGENTS.md`、デザイン基準は `docs/design-principles.md` を参照。
 
 ## デザインルール
 
